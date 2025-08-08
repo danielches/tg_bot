@@ -31,38 +31,38 @@
 ### `config.yaml`
 ```yaml
 telegram:
-  host: api.telegram.org
-  token: "YOUR_BOT_TOKEN"
-  request_timeout: 10s
-  updates_timeout: 10s
-  max_retries: 3
-  retry_delay_base: 1s
-  retry_delay_factor: 2
+  host: "api.telegram.org"
+  token: "YOUR_TELEGRAM_BOT_TOKEN"
+  request_timeout: "15s"
+  updates_timeout: "45s"
+  max_retries: 5
+  retry_delay_base: "2s"
+  retry_delay_factor: 1.5
 
 storage:
-  sqlite_path: "data/sqlite.db"
-  init_timeout: 10s
-  query_timeout: 5s
-  connection_lifetime: 30m
-  max_open_conns: 10
-  max_idle_conns: 5
+  sqlite_path: "data/sqlite/storage.db"
+  init_timeout: "10s"
+  query_timeout: "5s"
+  connection_lifetime: "10m"
+  max_open_conns: 20
+  max_idle_conns: 10
 
 consumer:
   batch_size: 100
-  worker_count: 5
-  poll_interval: 1s
-  empty_poll_interval: 1m
-  error_initial_delay: 100ms
-  error_max_delay: 5s
-  error_backoff_factor: 2
-  event_process_timeout: 10s
-  ack_timeout: 30s
+  worker_count: 15
+  poll_interval: "500ms"
+  empty_poll_interval: "3s"
+  error_initial_delay: "500ms"
+  error_max_delay: "1m"
+  error_backoff_factor: 1.8
+  event_process_timeout: "15s"
+  ack_timeout: "3s"
 
 server:
-  shutdown_timeout: 10s
+  shutdown_timeout: "20s"
 
 logger:
-  level: "info"
+  level: "info" # debug, info, warn, error
 ```
 4. Соберите проект:
 ```bash
