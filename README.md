@@ -27,7 +27,7 @@
 ```bash
   go mod download
 ```
-3. Создайте файл конфигурации config.yaml (пример выше)
+3. Создайте файл конфигурации config.yaml (пример ниже)
 ### `config.yaml`
 ```yaml
 telegram:
